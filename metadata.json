@@ -1,0 +1,7 @@
+{
+  "name": "HanListen - Korean Dictation & SRS",
+  "description": "A premium Korean listening and dictation app featuring natural AI-powered TTS, automated sentence splitting, and spaced repetition (SRS).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
